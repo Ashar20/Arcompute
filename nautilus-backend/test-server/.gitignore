@@ -1,0 +1,7 @@
+.env
+dist/
+node_modules/
+walrus-receipts.json
+wallets/backend.json
+models-storage.json
+container-registry.json

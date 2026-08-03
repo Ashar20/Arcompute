@@ -1,0 +1,44 @@
+{
+  "name": "arcompute-backend",
+  "version": "1.0.0",
+  "description": "Backend server for AI model registry with AES encryption and EVM blockchain integration",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "generate-wallet": "ts-node generate-backend-wallet.ts",
+    "test:e2e": "ts-node test-e2e.ts"
+  },
+  "dependencies": {
+    "@circle-fin/developer-controlled-wallets": "^10.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.13.0",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "multer": "^1.4.5-lts.1",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.9.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.11",
+    "@types/node": "^20.11.19",
+    "@types/uuid": "^9.0.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "evm",
+    "blockchain",
+    "ai",
+    "models",
+    "encryption",
+    "walrus"
+  ],
+  "author": "",
+  "license": "MIT"
+}
