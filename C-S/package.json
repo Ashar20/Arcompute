@@ -1,0 +1,30 @@
+{
+  "name": "oac-protocol",
+  "version": "1.0.0",
+  "description": "Secure WebSocket session-based communication protocol",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "test:integration": "jest src/tests/integration.test.ts --testTimeout=120000",
+    "test:encrypt": "ts-node src/scripts/test-encrypt.ts",
+    "userA": "ts-node src/examples/userA.ts",
+    "userB": "ts-node src/examples/userB.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ethers": "^6.13.0",
+    "node-fetch": "^3.3.2",
+    "typescript": "^5.3.3",
+    "ws": "^8.18.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/ws": "^8.18.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2"
+  }
+}
